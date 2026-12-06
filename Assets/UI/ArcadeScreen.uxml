@@ -9,17 +9,17 @@
 
         <ui:VisualElement name="StartPanel" class="center-card">
             <ui:Label text="TAPRUSH ARENA" class="title" />
-            <ui:Label text="Sentuh target secepat mungkin dalam 20 detik!" class="subtitle" />
-            <ui:Button name="PlayButton" text="MULAI MAIN" class="btn-primary" />
+            <ui:Label text="Tap the targets as fast as possible in 20 seconds!" class="subtitle" />
+            <ui:Button name="PlayButton" text="START GAME" class="btn-primary" />
         </ui:VisualElement>
 
         <ui:VisualElement name="GameOverPanel" class="center-card hidden">
             <ui:Label name="FinalScoreLabel" text="FINAL SCORE: 0" class="title" />
             <ui:Label name="SyncBadge" text="READY TO SUBMIT" class="subtitle" />
             <ui:TextField name="NameInput" value="ANDY" max-length="10" class="name-field" />
-            <ui:Button name="SubmitButton" text="KIRIM KE LEADERBOARD" class="btn-primary" />
+            <ui:Button name="SubmitButton" text="SUBMIT TO LEADERBOARD" class="btn-primary" />
             <ui:VisualElement name="LeaderboardContainer" class="lb-box" />
-            <ui:Button name="ReplayButton" text="MAIN LAGI" class="btn-primary" />
+            <ui:Button name="ReplayButton" text="PLAY AGAIN" class="btn-primary" />
         </ui:VisualElement>
 
     </ui:VisualElement>
